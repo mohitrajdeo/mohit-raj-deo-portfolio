@@ -88,10 +88,10 @@ export default function About() {
               I'm <span className="text-accent-cyan font-bold">Mohit Raj Deo</span> — a Computer Science undergraduate at Lovely Professional University with deep technical passion for high-concurrency backends, distributed systems, and cloud infrastructure.
             </p>
             <p>
-              I don't just write code — I build production platforms. At <strong>TheEduCode</strong>, I architected the <strong>NEPHIS</strong> cloud platform and high-throughput execution engines, replacing single-server bottlenecks and reducing latency by <strong>~40%</strong> while doubling concurrent capacity with Redis caching and AWS Auto Scaling.
+              I don't just write code — I build production platforms. At <strong>TheEduCode</strong>, I architected the <strong>NEPHIS</strong> execution substrate: a Judge0-compatible grading API with real databases and isolated labs, scaled with Redis caching and AWS Auto Scaling. Current evidence is published at <a className="text-accent-cyan hover:underline" href="https://eschaton.theeducode.com/proof" target="_blank" rel="noopener noreferrer">/proof</a>.
             </p>
             <p>
-              I also designed a self-hosted Supabase alternative using <strong>Amazon Aurora (PostgreSQL)</strong> and <strong>Backblaze B2</strong>, slashing cloud storage overhead by <strong>~60%</strong> with zero downtime.
+              I also designed a self-hosted Supabase alternative using <strong>Amazon Aurora (PostgreSQL)</strong> and <strong>Backblaze B2</strong>, preserving the REST contract while reducing dependence on managed object storage.
             </p>
             <p>
               In intellectual property, I hold a <strong>published patent at the Indian Patent Office (#202511089783)</strong> for an AI-powered system monitoring platform utilizing Isolation Forest and KNN on OS-level metrics to prevent compute waste and predict resource exhaustion.

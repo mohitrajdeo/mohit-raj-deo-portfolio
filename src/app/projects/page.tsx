@@ -41,6 +41,21 @@ export default function Projects() {
         </motion.p>
       </section>
 
+      {/* Evidence note */}
+      <section className="container mx-auto px-6 pt-4 relative z-10">
+        <div className="bg-white/5 border border-white/10 rounded-xl p-5 text-sm text-white/60 leading-relaxed">
+          <span className="font-mono text-accent-cyan text-xs tracking-wider uppercase block mb-2">How to read this page</span>
+          Some numbers below come from experiments run on a local server inside a VM
+          under controlled conditions. They are reproducible in that setup and remain
+          a valid record of that work. They are <strong className="text-white/80">not</strong> claims about
+          the current hosted service, which runs through a gateway with tenant auth,
+          rate limits and per-request credit metering. Current verified evidence:
+          <a className="text-accent-cyan hover:underline" href="https://eschaton.theeducode.com/proof" target="_blank" rel="noopener noreferrer"> /proof</a>.
+          Scoped trial key:
+          <a className="text-accent-cyan hover:underline" href="https://eschaton.theeducode.com/trial" target="_blank" rel="noopener noreferrer"> /trial</a>.
+        </div>
+      </section>
+
       {/* Patent Section */}
       <section className="container mx-auto px-6 py-12 relative z-10">
         <motion.div
@@ -80,7 +95,7 @@ export default function Projects() {
                     Our architecture integrates continuous OS-level metric telemetry with machine learning models: <strong>Isolation Forest</strong> for multi-dimensional anomaly detection and <strong>K-Nearest Neighbors (KNN)</strong> for workload pattern classification. Telemetry covers kernel thread counts, CPU usage spikes, memory allocations, disk I/O latency, and socket saturation.
                   </p>
                   <p>
-                    The intelligent resource optimizer proactively flags aberrant compute patterns before downtime occurs, slashing manual log triage overhead by <strong>~90%</strong> and reclaiming an estimated <strong>15–20% compute waste</strong>.
+                    The intelligent resource optimizer proactively flags aberrant compute patterns before downtime occurs. The figures reported in the patent study were observed on the tested workload; they are research observations, not hosted-service guarantees.
                   </p>
                   
                   <div className="pt-4 border-t border-white/10 flex flex-wrap gap-2 text-xs font-mono text-accent-amber/80">
@@ -126,12 +141,12 @@ export default function Projects() {
                   {/* Impact Metrics */}
                   <div className="grid grid-cols-2 gap-4">
                     <div className="bg-white/5 border border-white/10 rounded-lg p-4">
-                      <div className="text-2xl font-mono font-bold text-accent-amber mb-1">~90%</div>
-                      <div className="text-xs text-white/60">Reduction in manual monitoring overhead</div>
+                      <div className="text-2xl font-mono font-bold text-accent-amber mb-1">Patent</div>
+                      <div className="text-xs text-white/60">Published study 202511089783</div>
                     </div>
                     <div className="bg-white/5 border border-white/10 rounded-lg p-4">
-                      <div className="text-2xl font-mono font-bold text-accent-amber mb-1">15–20%</div>
-                      <div className="text-xs text-white/60">Compute waste prevented</div>
+                      <div className="text-2xl font-mono font-bold text-accent-amber mb-1">IF + KNN</div>
+                      <div className="text-xs text-white/60">Anomaly detection models</div>
                     </div>
                   </div>
                 </div>
@@ -182,24 +197,24 @@ export default function Projects() {
                 </div>
                 <h3 className="text-2xl font-bold mb-3 text-white">Nephis: APAC Cloud Compute &amp; Zero-Copy DB Platform</h3>
                 <p className="text-white/70 text-sm leading-relaxed mb-6">
-                  Architected and deployed Nephis, the first sovereign cloud platform engineered for Asia-Pacific &amp; Oceania (APAC) with global edge interconnects. Consolidates three specialized engines: sub-6ms hardware-isolated microVMs with zero-wait Docker layer streaming (Thanaton), &lt;15ms zero-copy PostgreSQL 16 branching (Mnemon-DB), and 38ms parallel code compilation (Eschaton). Backed by 69 native Model Context Protocol (MCP) tools for autonomous AI agents.
+                  Architected Nephis, a self-hostable execution substrate that consolidates three engines: Eschaton for Judge0-compatible grading, Thanaton for Firecracker microVM labs, and Mnemon-DB for PostgreSQL branching. Verified runtimes: C, C++, Java, Python and JavaScript. Verified engines: PostgreSQL 16, MySQL, MongoDB, Redis, SQLite and Qdrant. Full-stack labs are a design-partner preview, not a hosted SLA.
                 </p>
                 <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-6 bg-white/5 p-4 rounded-xl border border-white/5 font-mono">
                   <div>
-                    <span className="text-xl font-bold text-accent-cyan">&lt; 6ms</span>
-                    <p className="text-xs text-white/50">MicroVM Snapshot Boot</p>
+                    <span className="text-xl font-bold text-accent-cyan">5</span>
+                    <p className="text-xs text-white/50">Verified languages</p>
                   </div>
                   <div>
-                    <span className="text-xl font-bold text-accent-cyan">&lt; 15ms</span>
-                    <p className="text-xs text-white/50">PostgreSQL CoW Branch</p>
+                    <span className="text-xl font-bold text-accent-cyan">6</span>
+                    <p className="text-xs text-white/50">Verified DB engines</p>
                   </div>
                   <div>
-                    <span className="text-xl font-bold text-accent-cyan">38ms</span>
-                    <p className="text-xs text-white/50">Parallel Batch Fanout</p>
+                    <span className="text-xl font-bold text-accent-cyan">10/10</span>
+                    <p className="text-xs text-white/50">Live selfcheck</p>
                   </div>
                   <div>
-                    <span className="text-xl font-bold text-accent-cyan">69 Tools</span>
-                    <p className="text-xs text-white/50">Native MCP Suite</p>
+                    <span className="text-xl font-bold text-accent-cyan">Preview</span>
+                    <p className="text-xs text-white/50">Full-stack labs</p>
                   </div>
                 </div>
               </div>
@@ -210,7 +225,7 @@ export default function Projects() {
                 <span className="px-2 py-0.5 bg-black/40 rounded">PostgreSQL 16 Reflink</span>
                 <span className="px-2 py-0.5 bg-black/40 rounded">Docker Layer Streaming</span>
                 <span className="px-2 py-0.5 bg-black/40 rounded">Model Context Protocol (MCP)</span>
-                <span className="px-2 py-0.5 bg-black/40 rounded">AWS ap-south-1</span>
+                <span className="px-2 py-0.5 bg-black/40 rounded">Self-hostable</span>
               </div>
             </GlassCard>
           </motion.div>
@@ -228,20 +243,20 @@ export default function Projects() {
                   <div className="p-2 rounded-lg bg-accent-cyan/10 text-accent-cyan border border-accent-cyan/20">
                     <Terminal size={22} />
                   </div>
-                  <span className="text-xs font-mono text-accent-cyan bg-accent-cyan/10 px-2 py-1 rounded">100% Judge0 Drop-In</span>
+                  <span className="text-xs font-mono text-accent-cyan bg-accent-cyan/10 px-2 py-1 rounded">Judge0-compatible /v1/submissions</span>
                 </div>
                 <h3 className="text-2xl font-bold mb-3 text-white">Eschaton: Parallel Execution &amp; Void Speed Testing</h3>
                 <p className="text-white/70 text-sm leading-relaxed mb-6">
-                  Engineered Eschaton, a bare-metal parallel execution engine replacing sequential container clusters. Evaluates 50 test cases simultaneously in 38ms (70x faster), features sub-0.8ms early exit wrong-answer trapping, empirical Big-O complexity profiling, hardware CPU cycle counts, and automated extraction of ML <code>plot.png</code> visualizations.
+                  Eschaton is a Judge0-compatible grading API: existing clients change one URL and keep their frontend and scoring logic. Verified C, C++, Java, Python and JavaScript execution, Valgrind/ASan, per-test-case results and a preflight verdict. Benchmark figures from local-VM experiments are historical, not hosted-service claims — see the evidence note above.
                 </p>
                 <div className="grid grid-cols-2 gap-3 mb-6 bg-white/5 p-4 rounded-xl border border-white/5 font-mono">
                   <div>
-                    <span className="text-xl font-bold text-accent-cyan">38ms</span>
-                    <p className="text-xs text-white/50">50-Case Parallel Batch</p>
+                    <span className="text-xl font-bold text-accent-cyan">status_id 3</span>
+                    <p className="text-xs text-white/50">Accepted verdict verified</p>
                   </div>
                   <div>
-                    <span className="text-xl font-bold text-accent-cyan">Void Testing</span>
-                    <p className="text-xs text-white/50">Big-O &amp; ML Plots</p>
+                    <span className="text-xl font-bold text-accent-cyan">Valgrind</span>
+                    <p className="text-xs text-white/50">Sanitizer suites</p>
                   </div>
                 </div>
               </div>
@@ -267,20 +282,20 @@ export default function Projects() {
                   <div className="p-2 rounded-lg bg-accent-amber/10 text-accent-amber border border-accent-amber/20">
                     <Server size={22} />
                   </div>
-                  <span className="text-xs font-mono text-accent-amber bg-accent-amber/10 px-2 py-1 rounded">2,470+ Docker Pulls</span>
+                  <span className="text-xs font-mono text-accent-amber bg-accent-amber/10 px-2 py-1 rounded">Docker Hub distribution</span>
                 </div>
                 <h3 className="text-2xl font-bold mb-3 text-white">Judge0 Production AWS &amp; MySQL Edition</h3>
                 <p className="text-white/70 text-sm leading-relaxed mb-6">
-                  Published custom distribution (<code>mrdeo123/judge0-extra-ce</code>) on Docker Hub with 2,470+ pulls. Rebuilt runtime images to embed MySQL JDBC connectors, modernized language toolchains, and deployed across AWS EC2 Auto Scaling with Redis queue decoupling.
+                  Published a custom distribution (<code>mrdeo123/judge0-extra-ce</code>) on Docker Hub. Rebuilt runtime images to embed MySQL JDBC connectors, modernized language toolchains, and deployed across AWS EC2 Auto Scaling with Redis queue decoupling.
                 </p>
                 <div className="grid grid-cols-2 gap-3 mb-6 bg-white/5 p-4 rounded-xl border border-white/5 font-mono">
                   <div>
-                    <span className="text-xl font-bold text-accent-amber">2,470+</span>
-                    <p className="text-xs text-white/50">Verified Docker Pulls</p>
+                    <span className="text-xl font-bold text-accent-amber">MySQL</span>
+                    <p className="text-xs text-white/50">JDBC connector embedded</p>
                   </div>
                   <div>
-                    <span className="text-xl font-bold text-accent-amber">~40%</span>
-                    <p className="text-xs text-white/50">Latency Reduction</p>
+                    <span className="text-xl font-bold text-accent-amber">ASG</span>
+                    <p className="text-xs text-white/50">EC2 auto scaling</p>
                   </div>
                 </div>
               </div>
@@ -312,16 +327,16 @@ export default function Projects() {
                 </div>
                 <h3 className="text-2xl font-bold mb-3 text-white">Self-Hosted Backend &amp; Storage Platform</h3>
                 <p className="text-white/70 text-sm leading-relaxed mb-6">
-                  Architected a self-hosted backend platform eliminating cloud vendor lock-in. Routed Supabase PostgREST workloads into Amazon Aurora and migrated unstructured asset storage to Backblaze B2 via secure SSH tunneling with 100% API compatibility.
+                  Architected a self-hosted backend platform to reduce cloud vendor lock-in. Routed Supabase PostgREST workloads into Amazon Aurora and migrated unstructured asset storage to Backblaze B2 via secure SSH tunneling, preserving the existing REST contract.
                 </p>
                 <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-6 bg-white/5 p-4 rounded-xl border border-white/5 font-mono">
                   <div>
-                    <span className="text-xl font-bold text-accent-violet">~60%</span>
-                    <p className="text-xs text-white/50">Cloud Storage Savings</p>
+                    <span className="text-xl font-bold text-accent-violet">B2</span>
+                    <p className="text-xs text-white/50">Object storage</p>
                   </div>
                   <div>
-                    <span className="text-xl font-bold text-accent-violet">100%</span>
-                    <p className="text-xs text-white/50">API Compatibility</p>
+                    <span className="text-xl font-bold text-accent-violet">REST</span>
+                    <p className="text-xs text-white/50">Contract preserved</p>
                   </div>
                   <div>
                     <span className="text-xl font-bold text-accent-violet">Zero</span>

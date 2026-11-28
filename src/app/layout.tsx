@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     template: "%s | Mohit Raj Deo",
   },
   description:
-    "Official portfolio of Mohit Raj Deo — Principal Systems Architect & Creator of NEPHIS (nephis.theeducode.com). Architecting sub-38ms execution engines, zero-copy database branching, and Linux KVM microVMs. Published Patent #202511089783.",
+    "Official portfolio of Mohit Raj Deo — Principal Systems Architect & Creator of NEPHIS. Judge0-compatible grading backend with real databases and isolated labs. Published Patent #202511089783. Live evidence: eschaton.theeducode.com/proof.",
   keywords: [
     "Mohit Raj Deo",
     "Mohit Raj",

@@ -46,7 +46,7 @@ export default function Home() {
     { date: "Aug 2023", title: "Started B.Tech CSE at LPU (CGPA: 9.09)", description: "Began university education and foundational engineering concepts." },
     { date: "Mar 2025", title: "Built AI System Monitoring Platform", description: "Created ML-powered monitoring system detecting compute waste." },
     { date: "Jun 2025", title: "Patent Published (Indian Patent Office)", description: "Patent #202511089783 published for real-time monitoring platform." },
-    { date: "Oct 2025", title: "Architected NEPHIS Infrastructure (TheEduCode)", description: "Designed sub-38ms execution engine, XFS reflink DB branching, and KVM microVMs." },
+    { date: "Oct 2025", title: "Architected NEPHIS Infrastructure (TheEduCode)", description: "Designed a Judge0-compatible execution fabric with XFS reflink DB branching and KVM microVMs." },
     { date: "Present", title: "Expanding NEPHIS Systems Fabric", description: "Leasing high-throughput execution engines and zero-copy DB branches for automated testing." },
   ];
 
@@ -218,8 +218,8 @@ export default function Home() {
       <section className="w-full border-y border-white/10 bg-white/5 backdrop-blur-sm py-8 relative z-10 mt-[15vh]">
         <div className="container mx-auto px-6 grid grid-cols-2 lg:grid-cols-4 gap-8 text-center divide-white/10 lg:divide-x interactive">
           {[
-            { value: "~40%", label: "Latency Reduction Achieved" },
-            { value: "~60%", label: "Cloud Cost Savings" },
+            { value: "10/10", label: "Live selfcheck" },
+            { value: "5", label: "Verified languages" },
             { value: "9.09", label: "CGPA" },
             { value: "1", label: "Published Patent" },
           ].map((stat, idx) => (
@@ -363,7 +363,7 @@ export default function Home() {
                   title: "Distributed Code Execution Platform",
                   problem: "Single-server execution couldn't handle concurrent users — high latency.",
                   solution: "Built a distributed system using Judge0 CE, Aurora DB, Redis, and EC2 Auto Scaling.",
-                  metrics: ["~40% latency reduction", "2x concurrent capacity"],
+                  metrics: ["Redis queue + cache", "EC2 auto scaling"],
                   tech: ["Judge0", "Aurora", "Redis", "ASG", "ALB"],
                   color: "accent-cyan"
                 },
@@ -371,7 +371,7 @@ export default function Home() {
                   title: "Self-Hosted Backend Platform",
                   problem: "Managed Supabase/S3 costs were high and created vendor lock-in.",
                   solution: "Replicated core functionality with Backblaze B2 and SSH tunneling for secure access.",
-                  metrics: ["~60% cloud savings", "Full compatability"],
+                  metrics: ["B2 object storage", "REST contract preserved"],
                   tech: ["Backblaze B2", "PostgreSQL", "Supabase REST", "SSH"],
                   color: "accent-violet"
                 }
@@ -422,16 +422,16 @@ export default function Home() {
             <div className="p-8">
               <h3 className="text-2xl font-bold mb-4 text-white">AI-Powered Real-Time System Monitoring Platform</h3>
               <p className="text-white/70 mb-8 leading-relaxed">
-                Addresses real-time monitoring challenges using Isolation Forest and KNN models to proactively detect anomalies and memory leaks, preventing an estimated 15-20% compute waste.
+                Addresses real-time monitoring challenges using Isolation Forest and KNN models to proactively detect anomalies and memory leaks. The figures below are observations from the patent study under its tested workload, not hosted-service metrics.
               </p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
                 <div className="bg-white/5 p-4 rounded-lg text-center">
-                  <div className="text-accent-amber font-bold text-xl mb-1">~90%</div>
-                  <div className="text-[10px] text-white/40 uppercase tracking-wider">Effort Reduced</div>
+                  <div className="text-accent-amber font-bold text-xl mb-1">Patent</div>
+                  <div className="text-[10px] text-white/40 uppercase tracking-wider">Published study</div>
                 </div>
                 <div className="bg-white/5 p-4 rounded-lg text-center">
-                  <div className="text-accent-amber font-bold text-xl mb-1">20%</div>
-                  <div className="text-[10px] text-white/40 uppercase tracking-wider">Waste Saved</div>
+                  <div className="text-accent-amber font-bold text-xl mb-1">KNN + IF</div>
+                  <div className="text-[10px] text-white/40 uppercase tracking-wider">Detection models</div>
                 </div>
                 <div className="col-span-2 flex items-center gap-3 px-4">
                    <div className="flex flex-wrap gap-2 text-[10px] font-mono opacity-60">

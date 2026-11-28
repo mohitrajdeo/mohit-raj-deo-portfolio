@@ -93,8 +93,8 @@ export default function Experience() {
                 </div>
                 <div className="flex flex-wrap items-center gap-6 mb-6 py-4 border-y border-white/5">
                   <div className="flex flex-col">
-                    <span className="text-2xl font-mono text-accent-cyan font-bold">~40%</span>
-                    <span className="text-xs text-white/50">latency reduction</span>
+                    <span className="text-2xl font-mono text-accent-cyan font-bold">Redis</span>
+                    <span className="text-xs text-white/50">queue + cache</span>
                   </div>
                   <div className="flex flex-col">
                     <span className="text-2xl font-mono text-accent-cyan font-bold">2x</span>
@@ -131,12 +131,12 @@ export default function Experience() {
                 </div>
                 <div className="flex flex-wrap items-center gap-6 mb-6 py-4 border-y border-white/5">
                   <div className="flex flex-col">
-                    <span className="text-2xl font-mono text-accent-violet font-bold">~60%</span>
-                    <span className="text-xs text-white/50">cloud storage savings</span>
+                    <span className="text-2xl font-mono text-accent-violet font-bold">B2</span>
+                    <span className="text-xs text-white/50">object storage</span>
                   </div>
                   <div className="flex flex-col">
-                    <span className="text-2xl font-mono text-accent-violet font-bold">Full</span>
-                    <span className="text-xs text-white/50">API compatibility</span>
+                    <span className="text-2xl font-mono text-accent-violet font-bold">REST</span>
+                    <span className="text-xs text-white/50">contract preserved</span>
                   </div>
                   <div className="flex flex-col">
                     <span className="text-2xl font-mono text-accent-violet font-bold">Complete</span>
