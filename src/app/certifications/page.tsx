@@ -53,7 +53,7 @@ export default function Certifications() {
           
           <motion.div variants={itemVariants} className="col-span-1 md:col-span-2">
             <h2 className="text-2xl font-bold mb-6 flex items-center gap-3">
-              <GraduationCap className="text-accent-cyan" /> Education
+              <GraduationCap className="text-accent-cyan" /> Engineering Foundation
             </h2>
           </motion.div>
 
@@ -63,17 +63,13 @@ export default function Certifications() {
               <div>
                 <div className="flex justify-between items-start mb-4">
                   <div>
-                    <h3 className="text-xl font-bold text-white mb-1">Lovely Professional University</h3>
-                    <div className="text-accent-cyan text-sm font-mono mb-2">B.Tech in Computer Science & Engineering</div>
-                  </div>
-                  <div className="text-right">
-                    <div className="text-sm text-white/50 font-mono">Present</div>
-                    <div className="text-xs text-white/30 hidden sm:block">August 2023</div>
+                    <h3 className="text-xl font-bold text-white mb-1">Computer Science & Engineering</h3>
+                    <div className="text-accent-cyan text-sm font-mono mb-2">B.Tech &bull; Systems & Architecture Focus</div>
                   </div>
                 </div>
                 <div className="text-sm text-white/50 mb-6 flex items-center gap-2">
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                  Jalandhar, Punjab
+                  India
                 </div>
               </div>
               

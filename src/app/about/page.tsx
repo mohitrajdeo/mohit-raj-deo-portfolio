@@ -6,7 +6,7 @@ import { MonitorPlay, Cloud, BrainCircuit, Activity, Pickaxe, Award, ShieldCheck
 
 export default function About() {
   const journeySteps = [
-    { date: "Aug 2023", title: "Started B.Tech CSE at Lovely Professional University", description: "Began computer science engineering fundamentals, data structures, and distributed systems (CGPA: 9.09)." },
+    { date: "Aug 2023", title: "Initiated Core Systems & Low-Level Engineering", description: "Focused on Linux kernel virtualization, networking protocols, and systems design." },
     { date: "Mar 2025", title: "Engineered AI System Monitoring Platform", description: "Built ML-powered anomaly detection using Isolation Forest and KNN on OS metrics." },
     { date: "Jun 2025", title: "Patent Published (Indian Patent Office)", description: "Patent #202511089783 officially published for AI-driven real-time system monitoring." },
     { date: "Jul 2025", title: "Cloud Certifications (Oracle, AWS, NPTEL)", description: "Validated deep cloud architecture fundamentals with verified credentials." },
@@ -67,7 +67,7 @@ export default function About() {
                   <div className="absolute inset-0 bg-gradient-to-t from-space-900 via-transparent to-transparent opacity-80 pointer-events-none"></div>
                   <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between text-xs font-mono text-accent-cyan bg-space-900/80 backdrop-blur-md px-3 py-2 rounded-lg border border-accent-cyan/30">
                     <span>MOHIT RAJ DEO</span>
-                    <span className="text-white/60">LPU_CSE_9.09</span>
+                    <span className="text-white/60">SYSTEMS_ENGINEER</span>
                   </div>
                 </div>
               </div>
@@ -82,10 +82,10 @@ export default function About() {
             transition={{ duration: 0.8 }}
           >
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent-cyan/10 border border-accent-cyan/30 text-accent-cyan text-xs font-mono mb-2">
-              <ShieldCheck size={14} /> Systems Architect & Backend Engineer
+              <ShieldCheck size={14} /> Founding Systems Engineer
             </div>
             <p className="text-xl md:text-2xl text-white font-medium">
-              I'm <span className="text-accent-cyan font-bold">Mohit Raj Deo</span> — a Computer Science undergraduate at Lovely Professional University with deep technical passion for high-concurrency backends, distributed systems, and cloud infrastructure.
+              I'm <span className="text-accent-cyan font-bold">Mohit Raj Deo</span> — a Systems Engineer with deep technical passion for high-concurrency backends, kernel virtualization, low-latency runtimes, and distributed infrastructure.
             </p>
             <p>
               I don't just write code — I build production platforms. At <strong>TheEduCode</strong>, I architected the <strong>NEPHIS</strong> execution substrate: a Judge0-compatible grading API with real databases and isolated labs, scaled with Redis caching and AWS Auto Scaling. Current evidence is published at <a className="text-accent-cyan hover:underline" href="https://eschaton.theeducode.com/proof" target="_blank" rel="noopener noreferrer">/proof</a>.

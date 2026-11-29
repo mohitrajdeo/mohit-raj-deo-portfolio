@@ -26,9 +26,9 @@ import {
 import { GlassCard } from "@/components/ui/GlassCard";
 
 const roles = [
-  "Software & Systems Engineer",
-  "Principal Systems Architect (TheEduCode)",
-  "Distributed Systems & Cloud Engineer",
+  "Founding Systems Engineer",
+  "Low-Latency Runtimes & Kernel Virtualization",
+  "Distributed Systems & Cloud Infrastructure",
   "Creator of Eschaton & Judge0 AWS Edition",
 ];
 
@@ -43,7 +43,7 @@ export default function Home() {
   }, []);
 
   const journeySteps = [
-    { date: "Aug 2023", title: "Started B.Tech CSE at LPU (CGPA: 9.09)", description: "Began university education and foundational engineering concepts." },
+    { date: "Aug 2023", title: "Initiated Core Systems & Low-Level Engineering", description: "Focused on Linux kernel virtualization, networking protocols, and systems design." },
     { date: "Mar 2025", title: "Built AI System Monitoring Platform", description: "Created ML-powered monitoring system detecting compute waste." },
     { date: "Jun 2025", title: "Patent Published (Indian Patent Office)", description: "Patent #202511089783 published for real-time monitoring platform." },
     { date: "Oct 2025", title: "Architected NEPHIS Infrastructure (TheEduCode)", description: "Designed a Judge0-compatible execution fabric with XFS reflink DB branching and KVM microVMs." },
@@ -158,8 +158,8 @@ export default function Home() {
             />
             {/* HUD Elements */}
             <div className="absolute inset-0 flex items-center justify-center pointer-events-none z-10 text-[10px] font-mono text-accent-cyan/40">
-              <div className="absolute top-10 left-10">SRVC_ID: MRD_9.09</div>
-              <div className="absolute bottom-10 right-10">LOC: LPU_NODES</div>
+              <div className="absolute top-10 left-10">SRVC_ID: MRD_SYS</div>
+              <div className="absolute bottom-10 right-10">LOC: APAC_EDGE</div>
               <div className="absolute top-1/2 left-4 -translate-y-1/2 [writing-mode:vertical-rl] tracking-[1em]">SYSTEM_ADMIN</div>
             </div>
           </GlassCard>
@@ -220,7 +220,7 @@ export default function Home() {
           {[
             { value: "10/10", label: "Live selfcheck" },
             { value: "5", label: "Verified languages" },
-            { value: "9.09", label: "CGPA" },
+            { value: "69", label: "MCP Tools" },
             { value: "1", label: "Published Patent" },
           ].map((stat, idx) => (
             <motion.div
@@ -553,33 +553,24 @@ export default function Home() {
         </GlassCard>
       </section>
 
-      {/* Education & Certs */}
+      {/* Engineering Base & Certs */}
       <section id="certifications" className="container mx-auto px-6 py-24 relative z-10">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
           <div>
-            <h2 className="text-2xl font-bold mb-8 flex items-center gap-3"><GraduationCap className="text-accent-cyan" /> Academic Base</h2>
+            <h2 className="text-2xl font-bold mb-8 flex items-center gap-3"><GraduationCap className="text-accent-cyan" /> Engineering Foundation</h2>
             <div className="space-y-6">
               <GlassCard glowColor="cyan" className="p-6 border-t-2 border-t-accent-cyan/50">
                 <div className="flex justify-between items-start mb-4">
                   <div>
-                    <h3 className="font-bold text-white">Lovely Professional University</h3>
-                    <div className="text-accent-cyan text-[10px] font-mono">B.Tech in CSE | 2023 - Present</div>
+                    <h3 className="font-bold text-white">Computer Science & Engineering</h3>
+                    <div className="text-accent-cyan text-[10px] font-mono">B.Tech in CSE &bull; Systems & Architecture Focus</div>
                   </div>
                   <div className="text-center">
-                    <div className="text-lg font-bold text-accent-cyan font-mono">9.09</div>
-                    <div className="text-[8px] text-white/30 uppercase tracking-tighter">CGPA</div>
+                    <div className="text-lg font-bold text-accent-cyan font-mono">CORE</div>
+                    <div className="text-[8px] text-white/30 uppercase tracking-tighter">DEGREE</div>
                   </div>
                 </div>
                 <div className="text-[10px] text-white/50">Focus: Distributed Systems, Scalable Backend Architecture & AI Monitoring.</div>
-              </GlassCard>
-              <GlassCard glowColor="amber" className="p-6 border-t-2 border-t-accent-amber/50">
-                 <div className="flex justify-between items-start">
-                  <div>
-                    <h3 className="font-bold text-white">Red Rose School</h3>
-                    <div className="text-accent-amber text-[10px] font-mono">12th Science | 94%</div>
-                  </div>
-                  <span className="text-[10px] text-white/30 font-mono">2022</span>
-                </div>
               </GlassCard>
             </div>
           </div>

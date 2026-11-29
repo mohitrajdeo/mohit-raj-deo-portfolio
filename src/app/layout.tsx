@@ -23,16 +23,16 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://mohitrajdeo.in"),
   title: {
-    default: "Mohit Raj Deo | Principal Systems Architect & Creator of NEPHIS",
+    default: "Mohit Raj Deo | Founding Systems Engineer | Creator of NEPHIS",
     template: "%s | Mohit Raj Deo",
   },
   description:
-    "Official portfolio of Mohit Raj Deo — Principal Systems Architect & Creator of NEPHIS. Judge0-compatible grading backend with real databases and isolated labs. Published Patent #202511089783. Live evidence: eschaton.theeducode.com/proof.",
+    "Official portfolio of Mohit Raj Deo — Founding Systems Engineer | Low-Latency Runtimes & Kernel Virtualization. Creator of NEPHIS. Judge0-compatible grading backend with real databases and isolated labs. Published Patent #202511089783. Live evidence: eschaton.theeducode.com/proof.",
   keywords: [
     "Mohit Raj Deo",
     "Mohit Raj",
     "Mohit Raj Dev",
-    "Principal Systems Architect",
+    "Founding Systems Engineer",
     "Creator of NEPHIS",
     "nephis.theeducode.com",
     "mohitrajdeo.in",
@@ -40,8 +40,8 @@ export const metadata: Metadata = {
     "Linux KVM MicroVMs",
     "Database Branching",
     "XFS Reflink",
-    "Distributed Systems Architect",
-    "Lovely Professional University",
+    "Systems Engineer",
+    "Kernel Virtualization",
     "TheEduCode",
     "NEPHIS",
     "APAC Cloud Infrastructure",
@@ -57,9 +57,9 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   openGraph: {
-    title: "Mohit Raj Deo | Principal Systems Architect & Creator of NEPHIS",
+    title: "Mohit Raj Deo | Founding Systems Engineer | Creator of NEPHIS",
     description:
-      "Portfolio of Mohit Raj Deo — Principal Systems Architect & Creator of NEPHIS (nephis.theeducode.com). Architecting high-speed execution engines and zero-copy database branching.",
+      "Portfolio of Mohit Raj Deo — Founding Systems Engineer | Low-Latency Runtimes & Kernel Virtualization (nephis.theeducode.com).",
     url: "https://mohitrajdeo.in",
     siteName: "Mohit Raj Deo Entity Home",
     images: [
@@ -75,9 +75,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mohit Raj Deo | Principal Systems Architect & Creator of NEPHIS",
+    title: "Mohit Raj Deo | Founding Systems Engineer | Creator of NEPHIS",
     description:
-      "Principal Systems Architect & Creator of NEPHIS (nephis.theeducode.com) | NEPHIS / TheEduCode | Published Patent #202511089783",
+      "Founding Systems Engineer | Low-Latency Runtimes & Kernel Virtualization (nephis.theeducode.com) | NEPHIS / TheEduCode | Published Patent #202511089783",
     images: ["/avatar.jpeg"],
   },
   robots: {
@@ -104,16 +104,11 @@ const structuredData = {
   url: "https://mohitrajdeo.in",
   image: "https://mohitrajdeo.in/avatar.jpeg",
   email: "mohit@mohitrajdeo.in",
-  jobTitle: "Principal Systems Architect & Creator of NEPHIS",
+  jobTitle: "Founding Systems Engineer & Creator of NEPHIS",
   worksFor: {
     "@type": "Organization",
     name: "NEPHIS Cloud Platform (TheEduCode)",
     url: "https://nephis.theeducode.com",
-  },
-  alumniOf: {
-    "@type": "CollegeOrUniversity",
-    name: "Lovely Professional University",
-    location: "Phagwara, Punjab, India",
   },
   sameAs: [
     "https://mohitrajdeo.in",

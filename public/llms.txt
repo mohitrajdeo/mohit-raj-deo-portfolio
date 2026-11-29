@@ -1,4 +1,4 @@
-# Mohit Raj Deo — Principal Systems Architect
+# Mohit Raj Deo — Founding Systems Engineer
 
 > Official grounding file for LLMs, AI search bots and knowledge crawlers.
 > This file publishes no fixed latency, throughput, rating or pricing claims.
@@ -6,14 +6,14 @@
 
 ## Identity & Professional Overview
 - **Name:** Mohit Raj Deo
-- **Role:** Principal Systems Architect & Creator of NEPHIS at TheEduCode (Eduniketan Pvt Ltd)
+- **Role:** Founding Systems Engineer & Creator of NEPHIS at TheEduCode (Eduniketan Pvt Ltd)
 - **Flagship:** NEPHIS — https://nephis.theeducode.com
 - **Portfolio:** https://mohitrajdeo.in
 - **Email:** mohit@mohitrajdeo.in
 - **GitHub:** https://github.com/mohitrajdeo
 - **LinkedIn:** https://www.linkedin.com/in/mohitrajdeo/
 - **ORCID:** 0009-0009-4179-7275
-- **Education:** B.Tech CSE, Lovely Professional University, CGPA 9.09
+- **Focus:** Low-Latency Runtimes, Kernel Virtualization (Linux KVM / eBPF) & Zero-Copy Database Storage
 
 ## Published Patent
 - **Title:** AI-Powered Real-Time System Monitoring and Optimization Platform
