@@ -532,6 +532,102 @@ export default function Projects() {
           </GlassCard>
         </motion.div>
       </section>
+
+      {/* Public Proof Repositories & Systems */}
+      <section className="container mx-auto px-6 py-12 relative z-10">
+        <div className="mb-8">
+          <span className="font-mono text-accent-cyan text-xs tracking-wider uppercase block mb-2">Open Proof &amp; Engineering Systems</span>
+          <h2 className="text-3xl font-bold text-white">Public Proof Repositories &amp; AI / Reliability Systems</h2>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <GlassCard className="p-6 border-accent-cyan/20" hoverEffect glowColor="cyan">
+            <div className="flex items-center justify-between gap-3 mb-3">
+              <div className="flex items-center gap-2 text-accent-cyan font-mono text-sm font-bold">
+                <Github size={18} />
+                <span>Nephis MCP Server</span>
+              </div>
+              <a
+                href="https://github.com/mohitrajdeo/nephis-mcp-server"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-xs font-mono text-accent-cyan hover:underline inline-flex items-center gap-1"
+              >
+                GitHub <ExternalLink size={12} />
+              </a>
+            </div>
+            <p className="text-sm text-white/70 leading-relaxed mb-4">
+              47-tool Model Context Protocol server (<code className="text-accent-cyan">npx -y nephis-mcp-server</code>) enabling AI agents to spawn isolated microVMs, branch PostgreSQL databases, and run verified execution loops.
+            </p>
+            <div className="flex flex-wrap gap-2 text-xs font-mono text-white/60">
+              <span className="px-2 py-1 bg-white/5 rounded border border-white/10">MCP</span>
+              <span className="px-2 py-1 bg-white/5 rounded border border-white/10">TypeScript / Python</span>
+              <span className="px-2 py-1 bg-white/5 rounded border border-white/10">47 Tools</span>
+            </div>
+          </GlassCard>
+
+          <GlassCard className="p-6 border-accent-violet/20" hoverEffect glowColor="violet">
+            <div className="flex items-center justify-between gap-3 mb-3">
+              <div className="flex items-center gap-2 text-accent-violet font-mono text-sm font-bold">
+                <Activity size={18} />
+                <span>Nephis Benchmark Harness</span>
+              </div>
+              <a
+                href="https://github.com/mohitrajdeo/nephis-benchmark-harness"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-xs font-mono text-accent-violet hover:underline inline-flex items-center gap-1"
+              >
+                GitHub <ExternalLink size={12} />
+              </a>
+            </div>
+            <p className="text-sm text-white/70 leading-relaxed mb-4">
+              Reproducible N=1..30 kernel-probed benchmark harnesses measuring OverlayFS/cgroup v2 sandbox wake, <code className="text-accent-violet">/proc/smaps_rollup</code> PSS memory, and Mnemon Postgres branch wake under controlled concurrency.
+            </p>
+            <div className="flex flex-wrap gap-2 text-xs font-mono text-white/60">
+              <span className="px-2 py-1 bg-white/5 rounded border border-white/10">cgroups v2</span>
+              <span className="px-2 py-1 bg-white/5 rounded border border-white/10">JSONL Telemetry</span>
+              <span className="px-2 py-1 bg-white/5 rounded border border-white/10">N=1..30</span>
+            </div>
+          </GlassCard>
+
+          <GlassCard className="p-6 border-accent-amber/20" hoverEffect glowColor="amber">
+            <div className="flex items-center justify-between gap-3 mb-3">
+              <div className="flex items-center gap-2 text-accent-amber font-mono text-sm font-bold">
+                <BrainCircuit size={18} />
+                <span>COURSE &amp; AI Pipelines</span>
+              </div>
+              <span className="text-xs font-mono text-white/50">442 Tests</span>
+            </div>
+            <p className="text-sm text-white/70 leading-relaxed mb-4">
+              Multi-provider LLM orchestration factory (4 providers) with a 0ms deterministic AST syntax gate, JSON schema repair, and GraphRAG / Unsloth QLoRA fine-tuning workflows (Qwen3.5-4B, Q4_K_M GGUF export).
+            </p>
+            <div className="flex flex-wrap gap-2 text-xs font-mono text-white/60">
+              <span className="px-2 py-1 bg-white/5 rounded border border-white/10">Python AST</span>
+              <span className="px-2 py-1 bg-white/5 rounded border border-white/10">GraphRAG</span>
+              <span className="px-2 py-1 bg-white/5 rounded border border-white/10">QLoRA / GGUF</span>
+            </div>
+          </GlassCard>
+
+          <GlassCard className="p-6 border-accent-cyan/20" hoverEffect glowColor="cyan">
+            <div className="flex items-center justify-between gap-3 mb-3">
+              <div className="flex items-center gap-2 text-accent-cyan font-mono text-sm font-bold">
+                <Cpu size={18} />
+                <span>Sentinel (Brain20)</span>
+              </div>
+              <span className="text-xs font-mono text-white/50">10/10 Fault Harness</span>
+            </div>
+            <p className="text-sm text-white/70 leading-relaxed mb-4">
+              Closed-loop self-healing reliability engine (River streaming + conformal detection, Bayesian causal-DAG attribution, UCB1 bandit, 30s verify/rollback) verified on a 10/10 fault-injection harness and 36 tests (project-level scope).
+            </p>
+            <div className="flex flex-wrap gap-2 text-xs font-mono text-white/60">
+              <span className="px-2 py-1 bg-white/5 rounded border border-white/10">Python / River</span>
+              <span className="px-2 py-1 bg-white/5 rounded border border-white/10">Prometheus / OTel</span>
+              <span className="px-2 py-1 bg-white/5 rounded border border-white/10">36 Tests</span>
+            </div>
+          </GlassCard>
+        </div>
+      </section>
     </div>
   );
 }
