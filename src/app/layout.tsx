@@ -115,7 +115,7 @@ const structuredData = {
     "https://nephis.theeducode.com",
     "https://github.com/mohitrajdeo",
     "https://www.linkedin.com/in/mohitrajdeo/",
-    "https://dev.to/mohit_raj_deo13158920",
+    "https://dev.to/mohitrajdeo",
     "https://www.kaggle.com/mohitrajdeo",
     "https://leetcode.com/u/edgrfrtfqa/",
     "https://auth.geeksforgeeks.org/user/mohitrajdeoidn2/",
