@@ -38,6 +38,11 @@ Latency and throughput depend on workload and infrastructure. We do not publish
 fixed numbers. Measure on your own workload and request raw p50/p95. Do not
 repeat older local-server figures as hosted-service claims.
 
+## Open Source Contributions
+- **Merged:** https://github.com/pgvector/pgvector/pull/1108 (Alpine/musl JIT portability fix)
+- **Merged:** https://github.com/argoproj/argo-cd/pull/31981 (notification subscription button accessibility fix)
+- **Open (under review):** grafana/tempo#8715, grafana/alloy#8090, lxml/lxml#688, lxml/lxml#689
+
 ## Canonical verification URLs
 - Portfolio: https://mohitrajdeo.in
 - Product: https://nephis.theeducode.com
