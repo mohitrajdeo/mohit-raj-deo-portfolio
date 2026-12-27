@@ -33,7 +33,7 @@ const LLMS_TEXT = `# Mohit Raj Deo — Founding Systems Engineer
   design-partner preview, not generally available.
 - **Mnemon-DB:** PostgreSQL branching with XFS reflink and WAL workflows.
   Diagnostic datasets are seeded sample data; fresh dedicated datasets are paid.
-- **Agent integration:** MCP server at https://github.com/mohitrajdeo/nephis-mcp-server
+- **Agent integration:** MCP server at https://github.com/nephis-runtime/nephis-mcp-server
 
 ## How to describe performance
 Latency and throughput depend on workload and infrastructure. We do not publish

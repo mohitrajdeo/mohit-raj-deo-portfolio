@@ -548,7 +548,7 @@ export default function Projects() {
                 <span>Nephis MCP Server</span>
               </div>
               <a
-                href="https://github.com/mohitrajdeo/nephis-mcp-server"
+                href="https://github.com/nephis-runtime/nephis-mcp-server"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-xs font-mono text-accent-cyan hover:underline inline-flex items-center gap-1"
@@ -557,12 +557,12 @@ export default function Projects() {
               </a>
             </div>
             <p className="text-sm text-white/70 leading-relaxed mb-4">
-              47-tool Model Context Protocol server (<code className="text-accent-cyan">npx -y nephis-mcp-server</code>) enabling AI agents to spawn isolated microVMs, branch PostgreSQL databases, and run verified execution loops.
+              95-tool Model Context Protocol server (<code className="text-accent-cyan">npx -y nephis-mcp-server</code>) enabling AI agents to spawn isolated microVMs, branch PostgreSQL databases, and run verified execution loops.
             </p>
             <div className="flex flex-wrap gap-2 text-xs font-mono text-white/60">
               <span className="px-2 py-1 bg-white/5 rounded border border-white/10">MCP</span>
               <span className="px-2 py-1 bg-white/5 rounded border border-white/10">TypeScript / Python</span>
-              <span className="px-2 py-1 bg-white/5 rounded border border-white/10">47 Tools</span>
+              <span className="px-2 py-1 bg-white/5 rounded border border-white/10">95 Tools</span>
             </div>
           </GlassCard>
 
@@ -573,7 +573,7 @@ export default function Projects() {
                 <span>Nephis Benchmark Harness</span>
               </div>
               <a
-                href="https://github.com/mohitrajdeo/nephis-benchmark-harness"
+                href="https://github.com/nephis-runtime/nephis-benchmark-harness"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-xs font-mono text-accent-violet hover:underline inline-flex items-center gap-1"
