@@ -116,6 +116,8 @@ const structuredData = {
     "https://github.com/mohitrajdeo",
     "https://www.linkedin.com/in/mohitrajdeo/",
     "https://dev.to/mohitrajdeo",
+    "https://orcid.org/0009-0009-4179-7275",
+    "https://x.com/mohitrajdeo1315",
     "https://www.kaggle.com/mohitrajdeo",
     "https://leetcode.com/u/edgrfrtfqa/",
     "https://auth.geeksforgeeks.org/user/mohitrajdeoidn2/",
@@ -123,7 +125,7 @@ const structuredData = {
   knowsAbout: [
     "Linux KVM MicroVMs",
     "PostgreSQL XFS Reflink Branching",
-    "Sub-Millisecond Code Execution",
+    "Judge0-Compatible Code Execution",
     "eBPF Kernel Bypass",
     "Deterministic State Simulation",
     "Distributed Systems",
