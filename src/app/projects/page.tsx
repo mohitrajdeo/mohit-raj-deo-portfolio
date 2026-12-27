@@ -600,7 +600,7 @@ export default function Projects() {
               <span className="text-xs font-mono text-white/50">442 Tests</span>
             </div>
             <p className="text-sm text-white/70 leading-relaxed mb-4">
-              Multi-provider LLM orchestration factory (4 providers) with a 0ms deterministic AST syntax gate, JSON schema repair, and GraphRAG / Unsloth QLoRA fine-tuning workflows (Qwen3.5-4B, Q4_K_M GGUF export).
+              Multi-provider LLM orchestration factory (4 providers) with a deterministic AST syntax gate, JSON schema repair, and GraphRAG / Unsloth QLoRA fine-tuning workflows (Qwen3.5-4B, Q4_K_M GGUF export).
             </p>
             <div className="flex flex-wrap gap-2 text-xs font-mono text-white/60">
               <span className="px-2 py-1 bg-white/5 rounded border border-white/10">Python AST</span>
@@ -625,6 +625,46 @@ export default function Projects() {
               <span className="px-2 py-1 bg-white/5 rounded border border-white/10">Prometheus / OTel</span>
               <span className="px-2 py-1 bg-white/5 rounded border border-white/10">36 Tests</span>
             </div>
+          </GlassCard>
+        </div>
+      </section>
+      {/* Open Source Contributions Section */}
+      <section className="container mx-auto px-6 py-12 relative z-10">
+        <div className="mb-8">
+          <span className="font-mono text-accent-cyan text-xs tracking-wider uppercase block mb-2">Verified Open Source</span>
+          <h2 className="text-3xl font-bold text-white">Open Source Contributions</h2>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <GlassCard className="p-6 border-emerald-400/30" hoverEffect glowColor="cyan">
+            <div className="text-xs font-mono text-emerald-400 uppercase tracking-wider mb-3">Merged Pull Requests</div>
+            <ul className="space-y-3 text-sm text-white/75">
+              <li>
+                <a href="https://github.com/pgvector/pgvector/pull/1108" target="_blank" rel="noopener noreferrer" className="text-accent-cyan hover:underline font-mono font-bold">
+                  pgvector/pgvector#1108
+                </a>{" "}
+                — Guard <code className="text-white/90">target_clones</code> with <code className="text-white/90">__GLIBC__</code> instead of <code className="text-white/90">__gnu_linux__</code> (Alpine/musl JIT portability fix, merged Dec 2026).
+              </li>
+              <li>
+                <a href="https://github.com/argoproj/argo-cd/pull/31981" target="_blank" rel="noopener noreferrer" className="text-accent-cyan hover:underline font-mono font-bold">
+                  argoproj/argo-cd#31981
+                </a>{" "}
+                — Add accessible names to notification subscription buttons in Argo CD UI (merged Dec 2026).
+              </li>
+            </ul>
+          </GlassCard>
+
+          <GlassCard className="p-6 border-white/15" hoverEffect glowColor="violet">
+            <div className="text-xs font-mono text-accent-violet uppercase tracking-wider mb-3">Open (Under Review)</div>
+            <div className="flex flex-wrap gap-2 text-xs font-mono mb-4">
+              <a href="https://github.com/grafana/tempo/pull/8715" target="_blank" rel="noopener noreferrer" className="px-2.5 py-1 bg-white/5 hover:bg-white/10 rounded border border-white/10 text-white/80">grafana/tempo#8715</a>
+              <a href="https://github.com/grafana/alloy/pull/8090" target="_blank" rel="noopener noreferrer" className="px-2.5 py-1 bg-white/5 hover:bg-white/10 rounded border border-white/10 text-white/80">grafana/alloy#8090</a>
+              <a href="https://github.com/lxml/lxml/pull/688" target="_blank" rel="noopener noreferrer" className="px-2.5 py-1 bg-white/5 hover:bg-white/10 rounded border border-white/10 text-white/80">lxml/lxml#688</a>
+              <a href="https://github.com/lxml/lxml/pull/689" target="_blank" rel="noopener noreferrer" className="px-2.5 py-1 bg-white/5 hover:bg-white/10 rounded border border-white/10 text-white/80">lxml/lxml#689</a>
+            </div>
+            <p className="text-xs text-white/55 leading-relaxed">
+              Reproducible bug reports filed across <code>curl/curl</code>, <code>haproxy/haproxy</code>, <code>earthly/earthly</code>, <code>jmoiron/sqlx</code>, <code>dtolnay/thiserror</code>, <code>biomejs/biome</code>, <code>sxyazi/yazi</code>, and <code>vitest-dev/vitest</code>.
+            </p>
           </GlassCard>
         </div>
       </section>
